@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Geoffrey Ohadha Oduor
+# 👋 Hi, I’m Oduor Ohadha Geoffrey 
 **Flutter Developer & QA Specialist (Functional & Accessibility) | Full-Stack Enthusiast**
 
 [Portfolio Website](https://geoffreyohadhaportfolio.netlify.app/)
