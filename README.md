@@ -1,12 +1,17 @@
 # 👋 Hi, I’m Geoffrey Ohadha Oduor
-**Accessibility Tester & Flutter Developer | QA Specialist | Full-Stack Enthusiast**  
+**Flutter Developer & QA Specialist (Functional & Accessibility) | Full-Stack Enthusiast**
 
 [Portfolio Website](https://geoffreyohadhaportfolio.netlify.app/)
 
 ---
 
 ## 🌟 About Me
-I am a project-oriented Software Developer and Accessibility Tester with over 3 years of experience in full-stack development, database systems, and accessibility testing. I am passionate about creating impact-driven technology and building scalable, accessible solutions.
+
+Quality Assurance professional with **5+ years of experience** ensuring web and mobile applications are reliable, usable, and inclusive.
+
+- 🔍 **QA & Functional Testing:** Assessing app behavior against requirements, executing test scenarios, and validating fixes via regression testing.
+- ♿ **Accessibility Focus:** Auditing against **WCAG standards** and testing with assistive technologies to build inclusive digital experiences.
+- 💻 **Developer Mindset:** Leveraging a background in Flutter, backend systems, and full-stack development to write clear reproduction steps and collaborate effectively with engineering teams.
 
 <!-- Centered Profile Image -->
 <p align="center">
